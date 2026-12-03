@@ -44,6 +44,10 @@ You can open `index.html` directly, but a local server is recommended because br
 - Useful no-JavaScript fallbacks: the page content remains readable and the scene notes are open.
 - The vote stays in `localStorage` on that browser. It is not sent to a server, and votes from other visitors are not combined. If storage is blocked, the page explains that the vote lasts only for the open page.
 
+## Session history
+
+The coding-tool session history for this project is in [session-history/](session-history/).
+
 ## Check the project
 
 Run the dependency-free structural, accessibility, palette-contrast, no-JavaScript, vote, and source-figure checks with:
