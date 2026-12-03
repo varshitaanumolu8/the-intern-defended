@@ -32,7 +32,7 @@ You can open `index.html` directly, but a local server is recommended because br
 
 ## Open in VS Code
 
-1. In VS Code, choose **File → Open Folder…** and select `Desktop/the-intern-defended`.
+1. In VS Code, choose **File → Open Folder…** and select the project folder.
 2. To preview changes, open VS Code's integrated terminal, run the local-server command above, and refresh <http://localhost:8000>.
 
 ## Features and accessibility
