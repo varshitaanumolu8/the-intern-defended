@@ -54,26 +54,10 @@ python3 tests/check_site.py
 
 See [TESTING.md](TESTING.md) for what has and has not been exercised manually in a browser. Do not treat the poll as a real survey or the box-office gross as profit.
 
-## Publish with GitHub Pages
+## View the site
 
-The site is static, so GitHub Pages can serve it directly from the repository root.
-
-1. Create an empty GitHub repository named `the-intern-defended` (do not add a second README or license).
-2. Review the files and `git status` locally. This project has **not** been committed or pushed by this work.
-3. After you decide to make the first commit, add and commit the files yourself, then connect the repository:
-
-   ```bash
-   git add .
-   git commit -m "Build The Intern, Defended website"
-   git remote add origin https://github.com/YOUR-USERNAME/the-intern-defended.git
-   git branch -M main
-   git push -u origin main
-   ```
-
-4. On GitHub, open **Settings → Pages**. Set **Build and deployment → Source** to **Deploy from a branch**, select `main` and `/ (root)`, then save.
-5. After GitHub Pages finishes publishing, the site will be available at `https://YOUR-USERNAME.github.io/the-intern-defended/`.
-
-To publish later updates, commit and push them after reviewing the changes.
+- **Live:** https://varshitaanumolu8.github.io/the-intern-defended/
+- **Source:** this repository (published with GitHub Pages from the `test` branch)
 
 ## Before sharing
 
