@@ -4,7 +4,7 @@ An editorial, one-page case for taking Nancy Meyers' *The Intern* (2015) more se
 
 ## What you'll find
 
-- **Opening argument:** the requested headline, film context, and an original CSS-drawn senior-intern badge.
+- **Opening argument:** the headline, film context, and an original CSS-drawn senior-intern badge.
 - **The criticisms:** five interactive cards that turn familiar objections into considered counterarguments.
 - **The themes:** five short readings of the film's ideas, supported by its characters and choices.
 - **The scenes:** an expandable six-part timeline. Each entry distinguishes what happens from what it reveals and why it matters. Spoilers are noted.
